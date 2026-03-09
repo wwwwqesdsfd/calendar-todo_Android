@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+build/
+*.iml
+local.properties
+*.apk
+*.ap_
+*.dex
+*.class
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+*.log

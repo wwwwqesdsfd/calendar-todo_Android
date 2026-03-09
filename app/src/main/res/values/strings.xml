@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ======================================== -->
+<!-- 字符串资源 - strings.xml -->
+<!-- ======================================== -->
+<resources>
+    <string name="app_name">日历待办</string>
+    
+    <!-- 导航 -->
+    <string name="nav_calendar">日历</string>
+    <string name="nav_todos">待办</string>
+    <string name="nav_settings">设置</string>
+    
+    <!-- 视图模式 -->
+    <string name="view_month">月</string>
+    <string name="view_week">周</string>
+    <string name="view_day">日</string>
+    
+    <!-- 待办操作 -->
+    <string name="add_todo">添加待办</string>
+    <string name="edit_todo">编辑待办</string>
+    <string name="delete_todo">删除待办</string>
+    <string name="save_todo">保存</string>
+    <string name="cancel">取消</string>
+    
+    <!-- 待办字段 -->
+    <string name="todo_title">标题</string>
+    <string name="todo_title_hint">输入待办事项</string>
+    <string name="todo_date">日期</string>
+    <string name="todo_time">时间</string>
+    <string name="todo_start_date">开始日期</string>
+    <string name="todo_end_date">结束日期</string>
+    <string name="todo_priority">优先级</string>
+    <string name="todo_type">类型</string>
+    <string name="todo_progress">进度</string>
+    
+    <!-- 优先级 -->
+    <string name="priority_high">高</string>
+    <string name="priority_medium">中</string>
+    <string name="priority_low">低</string>
+    
+    <!-- 类型 -->
+    <string name="type_short">短事项</string>
+    <string name="type_long">长事项</string>
+    
+    <!-- 统计 -->
+    <string name="stats_total">总数</string>
+    <string name="stats_completed">已完成</string>
+    <string name="stats_pending">未完成</string>
+    
+    <!-- 设置 -->
+    <string name="settings_theme">主题</string>
+    <string name="settings_theme_light">亮色</string>
+    <string name="settings_theme_dark">暗色</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_notification">通知提醒</string>
+    <string name="settings_export">导出数据</string>
+    <string name="settings_import">导入数据</string>
+    
+    <!-- 通知 -->
+    <string name="notification_channel_name">待办提醒</string>
+    <string name="notification_channel_desc">待办事项提醒通知</string>
+    
+    <!-- 确认对话框 -->
+    <string name="confirm_delete">确定要删除这条待办吗？</string>
+    <string name="confirm_yes">确定</string>
+    <string name="confirm_no">取消</string>
+    
+    <!-- 空状态 -->
+    <string name="empty_todos">暂无待办事项</string>
+    <string name="empty_tips">点击 + 添加新待办</string>
+</resources>
